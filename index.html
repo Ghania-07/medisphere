@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find trusted specialists in Islamabad, Lahore, and Karachi.">
+  <title>Medisphere | Trusted Doctors in Pakistan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Medisphere home">
+      <span class="brand-mark">M</span>
+      <span>Medisphere</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <button id="loginButton" class="nav-button" type="button">Doctor / Admin Login</button>
+      <button id="logoutButton" class="nav-button hidden" type="button">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Trusted specialist directory</p>
+        <h1>Find the right doctor,<br>right when you need them.</h1>
+        <p>Browse verified specialists across Islamabad, Lahore, and Karachi by city and medical field.</p>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <span class="pulse-dot"></span>
+        <strong>10</strong>
+        <span>Specialists available</span>
+      </div>
+    </section>
+
+    <section class="filter-section" aria-labelledby="filterTitle">
+      <div>
+        <p class="eyebrow">Step-by-step search</p>
+        <h2 id="filterTitle">Choose your city and specialty</h2>
+      </div>
+      <div class="filter-grid">
+        <label for="cityFilter">
+          <span>1. City</span>
+          <select id="cityFilter">
+            <option value="">All Cities</option>
+          </select>
+        </label>
+        <label for="fieldFilter">
+          <span>2. Medical Field</span>
+          <select id="fieldFilter">
+            <option value="">All Fields</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="directory" aria-labelledby="directoryTitle">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Specialist directory</p>
+          <h2 id="directoryTitle">Doctors matching your search</h2>
+        </div>
+        <span id="resultCount" class="result-count"></span>
+      </div>
+      <div id="doctorGrid" class="doctor-grid"></div>
+      <div id="emptyState" class="empty-state hidden">
+        <strong>No doctors found</strong>
+        <span>Try a different city or medical field.</span>
+      </div>
+    </section>
+
+    <section id="adminDashboard" class="admin-dashboard hidden" aria-labelledby="dashboardTitle">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Admin tools</p>
+          <h2 id="dashboardTitle">Doctor Management Dashboard</h2>
+        </div>
+        <button id="showAddForm" class="primary-button" type="button">Add New Doctor</button>
+      </div>
+
+      <form id="doctorForm" class="doctor-form hidden">
+        <input id="doctorId" type="hidden">
+        <div class="form-heading">
+          <h3 id="formTitle">Add a doctor</h3>
+          <button id="cancelForm" class="text-button" type="button">Cancel</button>
+        </div>
+        <div class="form-grid">
+          <label>City
+            <select id="doctorCity" required>
+              <option value="">Select city</option>
+              <option value="Faisalabad">Faisalabad</option>
+              <option value="Islamabad">Islamabad</option>
+              <option value="Karachi">Karachi</option>
+              <option value="Lahore">Lahore</option>
+              <option value="Multan">Multan</option>
+              <option value="Peshawar">Peshawar</option>
+              <option value="Rawalpindi">Rawalpindi</option>
+            </select>
+          </label>
+          <label>Medical Field
+            <select id="doctorField" required>
+              <option value="">Select field</option>
+              <option value="Cardiology">Cardiology</option>
+              <option value="Dermatology">Dermatology</option>
+              <option value="Neurology">Neurology</option>
+              <option value="Pediatrics">Pediatrics</option>
+              <option value="Orthopedics">Orthopedics</option>
+              <option value="Gynecology & Obstetrics">Gynecology & Obstetrics</option>
+              <option value="ENT Specialist">ENT Specialist</option>
+              <option value="Gastroenterology">Gastroenterology</option>
+            </select>
+          </label>
+          <label>Doctor Name<input id="doctorName" required></label>
+          <label>Qualifications<input id="doctorQualifications" required></label>
+          <label>Years of Experience<input id="doctorExperience" type="number" min="0" max="60" required></label>
+          <label>Hospital / Clinic<input id="doctorHospital" required></label>
+          <label>Sector / Area<input id="doctorArea" required></label>
+          <label>Available Timing<input id="doctorTiming" required></label>
+          <label class="wide">Photo URL<input id="doctorPhoto" type="url" required></label>
+          <label class="checkbox-label wide">
+            <input id="doctorTop" type="checkbox">
+            <span>Top Specialist</span>
+          </label>
+        </div>
+        <button class="primary-button" type="submit">Save Doctor</button>
+      </form>
+
+      <div id="adminDoctorList" class="admin-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Medisphere</span>
+    <span>Trusted specialist care across Pakistan</span>
+  </footer>
+
+  <div id="loginModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+    <div class="modal-panel">
+      <button id="closeLogin" class="modal-close" type="button" aria-label="Close login">&times;</button>
+      <p class="eyebrow">Secure access</p>
+      <h2 id="loginTitle">Doctor / Admin Login</h2>
+      <form id="loginForm">
+        <label>Username<input id="loginUsername" autocomplete="username" required></label>
+        <label>Password<input id="loginPassword" type="password" autocomplete="current-password" required></label>
+        <button class="primary-button" type="submit">Login</button>
+        <p id="loginError" class="form-error hidden">Incorrect username or password.</p>
+      </form>
+      <div class="helper-note">
+        <strong>Demo credentials</strong>
+        <span>Username: <code>admin</code></span>
+        <span>Password: <code>medisphere123</code></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+Islamabad|Cardiology|Dr. Saeed Ullah Shah|MBBS, FCPS (Cardiology), MRCP (UK)|25|Shifa International Hospital|H-8/4|Mon-Sat 09:30 AM - 04:00 PM|https://shifa.com.pk/wp-content/uploads/2024/08/dr-saeedullah-shah.jpg|true
+Islamabad|Cardiology|Dr. Omar Idris Mufti|MBBS, FCPS (Cardiology)|12|Maroof International Hospital|F-10 Markaz|Mon-Fri 11:00 AM - 03:00 PM|https://maroof.com.pk/wp-content/uploads/2024/05/dr-omar-idris-mufti.jpg|false
+Islamabad|Dermatology|Dr. Tahir Kamal|MBBS, MCPS, FCPS (Dermatology)|30|Maroof International Hospital|F-10 Markaz|Mon-Sat 11:00 AM - 03:00 PM|https://maroof.com.pk/wp-content/uploads/2024/05/dr-tahir-kamal.jpg|true
+Islamabad|Neurology|Dr. Arsalan Ahmad|MBBS, FCPS (Neurology)|25|Shifa International Hospital|H-8/4|Mon-Thu 09:30 AM - 01:30 PM|https://shifa.com.pk/wp-content/uploads/2024/08/dr-arsalan-ahmad.jpg|true
+Islamabad|Orthopedics|Dr. Sohail Rehman|MBBS, FCPS (Orthopedics)|18|Saeed International Hospital|Islamabad|Tue-Sat 02:00 PM - 06:00 PM|https://saeedhospital.com.pk/wp-content/uploads/2024/05/dr-sohail-rehman.jpg|true
+Lahore|Dermatology|Dr. Wajieha Saeed|MBBS, FCPS (Dermatology)|16|Enhance Derma & Laser Clinic|Cavalry Ground|Mon-Sat 12:00 PM - 05:00 PM|https://enhancederma.com/wp-content/uploads/2024/05/dr-wajieha-saeed.jpg|true
+Lahore|Dermatology|Assoc. Prof. Dr. Talat Masood Akbar|MBBS, FCPS (Dermatology)|19|Farooq Hospital|DHA Lahore|Mon-Fri 03:00 PM - 07:00 PM|https://farooqhospital.com.pk/wp-content/uploads/2024/05/dr-talat-masood-akbar.jpg|false
+Lahore|Pediatrics|Dr. Ibrahim Yusuf|MBBS, FCPS (Pediatrics)|20|Hameed Latif Hospital|Garden Town|Mon-Sat 10:00 AM - 02:00 PM|https://hameedlatifhospital.com/wp-content/uploads/2024/05/dr-ibrahim-yusuf.jpg|true
+Karachi|Neurology|Dr. Arshad Mehmood|MBBS, FCPS (Neurology)|14|Aga Khan University Hospital|Stadium Road|Mon-Fri 09:00 AM - 01:00 PM|https://www.aku.edu/pakistan/doctors/PublishingImages/dr-arshad-mehmood.jpg|true
+Karachi|Dermatology|Dr. Khadija Malik|MBBS, FCPS (Dermatology)|16|South City Hospital|Clifton|Tue-Sat 11:00 AM - 04:00 PM|https://southcityhospital.org/wp-content/uploads/2024/05/dr-khadija-malik.jpg|true
+Islamabad|Cardiology|Dr. Zubair Khan|MBBS, FCPS|22|Kulsum International Hospital|Blue Area|Mon-Fri 05:00 PM - 08:00 PM|https://kulsum.com.pk/wp-content/uploads/2024/05/dr-zubair-khan.jpg|true
+Islamabad|Gynecology & Obstetrics|Dr. Ayesha Siddiqui|MBBS, FCPS|18|Ali Medical Centre|F-8 Markaz|Mon-Sat 11:00 AM - 02:30 PM|https://alimc.com.pk/wp-content/uploads/2024/05/dr-ayesha-siddiqui.jpg|true
+Islamabad|ENT Specialist|Dr. Kamran Hameed|MBBS, FCPS|16|Quaid-e-Azam International Hospital|Golra Mor|Tue-Sat 03:00 PM - 06:00 PM|https://qaih.com.pk/wp-content/uploads/2024/05/dr-kamran-hameed.jpg|false
+Rawalpindi|Cardiology|Dr. Tariq Mahmood|MBBS, FCPS, FRCP|28|Armed Forces Institute of Cardiology (AFIC)|Mall Road|Mon-Thu 04:00 PM - 07:00 PM|https://afic.gov.pk/wp-content/uploads/2024/05/dr-tariq-mahmood.jpg|true
+Rawalpindi|Pediatrics|Dr. Nighat Yasmin|MBBS, FCPS|20|Fauji Foundation Hospital|Jhelum Road|Mon-Sat 10:00 AM - 01:30 PM|https://fauji.org.pk/wp-content/uploads/2024/05/dr-nighat-yasmin.jpg|true
+Lahore|Gastroenterology|Dr. Salman Kazmi|MBBS, MRCP|19|Doctors Hospital & Medical Centre|Johar Town|Mon-Fri 05:00 PM - 08:30 PM|https://doctorshospital.com.pk/wp-content/uploads/2024/05/dr-salman-kazmi.jpg|true
+Lahore|Gynecology & Obstetrics|Dr. Farah Naz|MBBS, FCPS|17|Shaukat Khanum Memorial Hospital|Johar Town|Tue-Sat 02:00 PM - 05:00 PM|https://shaukatkhanum.org.pk/wp-content/uploads/2024/05/dr-farah-naz.jpg|false
+Karachi|Orthopedics|Dr. Zafar Iqbal|MBBS, FRCS|24|Liaquat National Hospital|Stadium Road|Mon-Wed-Fri 03:00 PM - 06:30 PM|https://lnh.edu.pk/wp-content/uploads/2024/05/dr-zafar-iqbal.jpg|true
+Karachi|Pediatrics|Dr. Samina Qureshi|MBBS, DCH, FCPS|15|Ziauddin Hospital|Clifton|Tue-Sat 11:00 AM - 02:00 PM|https://ziauddin.edu.pk/wp-content/uploads/2024/05/dr-samina-qureshi.jpg|false
+Peshawar|Neurology|Dr. Fazal-ur-Rehman|MBBS, FCPS|21|Northwest General Hospital|Hayatabad|Mon-Fri 12:00 PM - 04:00 PM|https://nwgh.pk/wp-content/uploads/2024/05/dr-fazal-ur-rehman.jpg|true
+Multan|Cardiology|Dr. Kashif Ali|MBBS, FCPS|19|Chaudhry Pervaiz Elahi Institute of Cardiology|Multan|Mon-Sat 04:30 PM - 08:00 PM|https://cpic.edu.pk/wp-content/uploads/2024/05/dr-kashif-ali.jpg|true
+Faisalabad|Dermatology|Dr. Rabia Anwar|MBBS, FCPS|14|Faisalabad International Hospital|Canal Road|Tue-Sat 11:30 AM - 03:30 PM|https://fih.com.pk/wp-content/uploads/2024/05/dr-rabia-anwar.jpg|true
+Faisalabad|Cardiology|Dr. Muhammad Aslam|MBBS, FCPS, FRCP|25|Faisalabad Institute of Cardiology|Civil Lines|Mon-Thu 4 PM - 7:30 PM|https://fic.gov.pk/wp-content/uploads/2024/05/dr-muhammad-aslam.jpg|false
+Faisalabad|Cardiology|Dr. Tariq Javed|MBBS, FCPS|22|Allied Hospital & Mujahid Hospital|Madina Town|Tue-Sat 5 PM - 8 PM|https://alliedhospital.gov.pk/wp-content/uploads/2024/05/dr-tariq-javed.jpg|false
+Faisalabad|Neurology|Dr. Zahid Mahmood|MBBS, FCPS|21|National Hospital|Jinnah Colony|Mon-Fri 3 PM - 6:30 PM|https://nationalhospital.com.pk/wp-content/uploads/2024/05/dr-zahid-mahmood.jpg|false
+Faisalabad|Orthopedics|Dr. Kamran Siddique|MBBS, FCPS, FRCS|23|Mian Trust Hospital|Susan Road|Mon-Sat 4 PM - 7:30 PM|https://miantrusthospital.com/wp-content/uploads/2024/05/dr-kamran-siddique.jpg|false
+Faisalabad|Pediatrics|Dr. Bushra Khalid|MBBS, FCPS|19|Children Hospital & Aziz Fatimah Hospital|Gulistan Colony|Mon-Sat 10 AM - 2 PM|https://azizfatimahhospital.com/wp-content/uploads/2024/05/dr-bushra-khalid.jpg|false
+Faisalabad|Gynecology & Obstetrics|Dr. Hina Tariq|MBBS, FCPS|18|Aziz Fatimah Hospital|Gulistan Colony|Mon-Sat 11 AM - 2:30 PM|https://azizfatimahhospital.com/wp-content/uploads/2024/05/dr-hina-tariq.jpg|false
+Faisalabad|Gastroenterology|Dr. Rizwan Ahmed|MBBS, FCPS, MRCP|20|Sahara Medical Center|People's Colony|Tue-Sat 5 PM - 8 PM|https://saharmedical.com.pk/wp-content/uploads/2024/05/dr-rizwan-ahmed.jpg|false
+Faisalabad|ENT Specialist|Dr. Nadeem Akhtar|MBBS, FCPS|17|Faisalabad Medical Center|Jail Road|Mon-Fri 4 PM - 7 PM|https://fmc.com.pk/wp-content/uploads/2024/05/dr-nadeem-akhtar.jpg|false
+Islamabad|Dermatology|Dr. Naila Jabeen|MBBS, FCPS|18|PAF Hospital|E-9|Mon-Sat 10 AM - 1:30 PM|https://pafhospital.com.pk/wp-content/uploads/2024/05/dr-naila-jabeen.jpg|false
+Islamabad|Pediatrics|Dr. Ejaz Ahmed Khan|MBBS, FCPS|22|Shifa International Hospital|H-8/4|Mon-Fri 9 AM - 1 PM|https://shifa.com.pk/wp-content/uploads/2024/05/dr-ejaz-ahmed-khan.jpg|false
+Islamabad|Gastroenterology|Dr. Shahid Mahmood|MBBS, FCPS, MRCP|24|Shifa International Hospital|H-8/4|Mon-Fri 2 PM - 5 PM|https://shifa.com.pk/wp-content/uploads/2024/05/dr-shahid-mahmood.jpg|false
+Karachi|Cardiology|Dr. Naeemul Haq|MBBS, FCPS, FRCP|26|NICVD|Rafiqui Shaheed Road|Mon-Thu 3 PM - 6:30 PM|https://nicvd.org/wp-content/uploads/2024/05/dr-naeemul-haq.jpg|false
+Karachi|Cardiology|Dr. Farhan Siddiqui|MBBS, FCPS|20|Aga Khan University Hospital|Stadium Road|Tue-Sat 10 AM - 2 PM|https://www.aku.edu/pakistan/doctors/PublishingImages/dr-farhan-siddiqui.jpg|false
+Karachi|Gynecology & Obstetrics|Dr. Sadia Hassan|MBBS, FCPS|19|Aga Khan University Hospital|Stadium Road|Tue-Sat 10 AM - 1:30 PM|https://www.aku.edu/pakistan/doctors/PublishingImages/dr-sadia-hassan.jpg|false
+Karachi|Gastroenterology|Dr. Javed Iqbal|MBBS, FCPS, MRCP|23|Patel Hospital|Gulshan-e-Iqbal|Mon-Fri 4 PM - 7:30 PM|https://patelhospital.com.pk/wp-content/uploads/2024/05/dr-javed-iqbal.jpg|false
+Karachi|ENT Specialist|Dr. Asim Raza|MBBS, FCPS|18|Liaquat National Hospital|Stadium Road|Tue-Sat 2 PM - 5:30 PM|https://lnh.edu.pk/wp-content/uploads/2024/05/dr-asim-raza.jpg|false
+Lahore|Cardiology|Dr. Bilal Ahmed|MBBS, FCPS, FRCP|27|Punjab Institute of Cardiology|Jail Road|Mon-Fri 4 PM - 7:30 PM|https://pic.edu.pk/wp-content/uploads/2024/05/dr-bilal-ahmed.jpg|false
+Lahore|Cardiology|Dr. Adnan Malik|MBBS, FCPS|21|Ittefaq Hospital|Model Town|Mon-Sat 11 AM - 3 PM|https://ittefaqhospital.com/wp-content/uploads/2024/05/dr-adnan-malik.jpg|false
+Lahore|Neurology|Dr. Mansoor Ali|MBBS, FCPS|23|Doctors Hospital|Johar Town|Mon-Thu 3 PM - 6:30 PM|https://doctorshospital.com.pk/wp-content/uploads/2024/05/dr-mansoor-ali.jpg|false
+Lahore|Orthopedics|Dr. Imranullah Khan|MBBS, FCPS, FRCS|24|Omar Hospital & Cardiac Centre|Jail Road|Tue-Sat 5 PM - 8:30 PM|https://omarhospital.com/wp-content/uploads/2024/05/dr-imranullah-khan.jpg|false
+Lahore|ENT Specialist|Dr. Hassan Tariq|MBBS, FCPS|19|National Hospital & Medical Centre|DHA|Mon-Sat 3 PM - 6:30 PM|https://nationalhospital.com.pk/wp-content/uploads/2024/05/dr-hassan-tariq.jpg|false
+Multan|Cardiology|Dr. Tariq Aziz|MBBS, FCPS|21|Multan Institute of Cardiology|Cantt|Mon-Fri 3 PM - 6:30 PM|https://mic.edu.pk/wp-content/uploads/2024/05/dr-tariq-aziz.jpg|false
+Multan|Dermatology|Dr. Mehwish Fatima|MBBS, FCPS|16|City Hospital|Nishtar Road|Tue-Sat 11 AM - 3 PM|https://cityhospitalmultan.com/wp-content/uploads/2024/05/dr-mehwish-fatima.jpg|false
+Multan|Neurology|Dr. Sajjad Hussain|MBBS, FCPS|22|Bakhtawar Amin Memorial Hospital|Northern Bypass|Mon-Fri 2 PM - 5:30 PM|https://bakhtawaramin.com/wp-content/uploads/2024/05/dr-sajjad-hussain.jpg|false
+Multan|Orthopedics|Dr. Faisal Mehmood|MBBS, FCPS, FRCS|24|Mukhtar A. Sheikh Hospital|Khanewal Road|Mon-Sat 4 PM - 7:30 PM|https://mashospital.com/wp-content/uploads/2024/05/dr-faisal-mehmood.jpg|false
+Multan|Pediatrics|Dr. Usman Ghani|MBBS, FCPS|19|Mukhtar A. Sheikh Hospital|Khanewal Road|Mon-Fri 3:30 PM - 7 PM|https://mashospital.com/wp-content/uploads/2024/05/dr-usman-ghani.jpg|false
+Multan|Gynecology & Obstetrics|Dr. Shumaila Raza|MBBS, FCPS|18|Bakhtawar Amin Medical Center|Multan|Mon-Sat 11 AM - 2:30 PM|https://bakhtawaramin.com/wp-content/uploads/2024/05/dr-shumaila-raza.jpg|false
+Multan|Gastroenterology|Dr. Aamir Shahzad|MBBS, FCPS, MRCP|20|Nishtar Hospital & Medicare Clinic|Abdali Road|Tue-Sat 5 PM - 8 PM|https://nishtarhospital.com/wp-content/uploads/2024/05/dr-aamir-shahzad.jpg|false
+Multan|ENT Specialist|Dr. Khalid Mahmood|MBBS, FCPS|18|Fatima Medical Center|Gulgasht Colony|Mon-Fri 4 PM - 7 PM|https://fatimamedical.com/wp-content/uploads/2024/05/dr-khalid-mahmood.jpg|false
+Peshawar|Cardiology|Dr. Sajid Khan|MBBS, FCPS|22|Rehman Medical Institute|Hayatabad|Mon-Sat 2 PM - 6 PM|https://rmi.edu.pk/wp-content/uploads/2024/05/dr-sajid-khan.jpg|false
+Peshawar|Cardiology|Dr. Haroon Rashid|MBBS, FCPS, FRCP|25|Peshawar Institute of Cardiology|Hayatabad|Mon-Fri 4 PM - 7:30 PM|https://pic.edu.pk/wp-content/uploads/2024/05/dr-haroon-rashid.jpg|false
+Peshawar|Dermatology|Dr. Palwasha Khan|MBBS, FCPS|17|Northwest General Hospital|Hayatabad|Tue-Sat 11 AM - 3 PM|https://nwgh.pk/wp-content/uploads/2024/05/dr-palwasha-khan.jpg|false
+Peshawar|Orthopedics|Dr. Tariq Afridi|MBBS, FCPS, FRCS|23|Khyber Teaching Hospital & Clinic|University Road|Mon-Sat 3:30 PM - 7 PM|https://kth.gov.pk/wp-content/uploads/2024/05/dr-tariq-afridi.jpg|false
+Peshawar|Pediatrics|Dr. Yasir Arafat|MBBS, FCPS|19|Rehman Medical Institute|Hayatabad|Mon-Sat 10 AM - 2 PM|https://rmi.edu.pk/wp-content/uploads/2024/05/dr-yasir-arafat.jpg|false
+Peshawar|Gynecology & Obstetrics|Dr. Gulalai Afridi|MBBS, FCPS|20|Khyber Teaching Hospital|University Road|Tue-Sat 10:30 AM - 2 PM|https://kth.gov.pk/wp-content/uploads/2024/05/dr-gulalai-afridi.jpg|false
+Peshawar|Gastroenterology|Dr. Zia-ul-Haq|MBBS, FCPS, MRCP|22|Lady Reading Hospital & Dabgari Clinic|Peshawar|Mon-Fri 4 PM - 7:30 PM|https://lrh.gov.pk/wp-content/uploads/2024/05/dr-zia-ul-haq.jpg|false
+Peshawar|ENT Specialist|Dr. Naeem Khan|MBBS, FCPS|18|Northwest General Hospital|Hayatabad|Tue-Sat 2 PM - 5:30 PM|https://nwgh.pk/wp-content/uploads/2024/05/dr-naeem-khan.jpg|false
+Rawalpindi|Cardiology|Dr. Naveed Akhtar|MBBS, FCPS|21|Rawalpindi Institute of Cardiology|Rawal Road|Mon-Sat 3 PM - 6:30 PM|https://ric.gov.pk/wp-content/uploads/2024/05/dr-naveed-akhtar.jpg|false
+Rawalpindi|Dermatology|Dr. Saima Batool|MBBS, FCPS|17|Hearts International Hospital|Mall Road|Tue-Sat 11:30 AM - 3:30 PM|https://heartsinternationalhospital.com/wp-content/uploads/2024/05/dr-saima-batool.jpg|false
+Rawalpindi|Neurology|Dr. Kamran Yousaf|MBBS, FCPS|22|Fauji Foundation Hospital|Jhelum Road|Mon-Fri 2 PM - 5:30 PM|https://fauji.org.pk/wp-content/uploads/2024/05/dr-kamran-yousaf.jpg|false
+Rawalpindi|Orthopedics|Dr. Waqar Ahmed|MBBS, FCPS, FRCS|23|Medicsi Clinic|Murree Road|Mon-Fri 4:30 PM - 8 PM|https://medicsi.com.pk/wp-content/uploads/2024/05/dr-waqar-ahmed.jpg|false
+Rawalpindi|Gynecology & Obstetrics|Dr. Shazia Parveen|MBBS, FCPS|19|Holy Family Hospital & Safari Hospital|Bahria Town|Mon-Sat 11 AM - 2:30 PM|https://holyfamilyhospital.gov.pk/wp-content/uploads/2024/05/dr-shazia-parveen.jpg|false
+Rawalpindi|Gastroenterology|Dr. Mudassar Hussain|MBBS, FCPS, MRCP|21|Bilal Hospital|Satellite Town|Tue-Sat 4 PM - 7:30 PM|https://bilalhospital.com/wp-content/uploads/2024/05/dr-mudassar-hussain.jpg|false
+Rawalpindi|ENT Specialist|Dr. Asif Mehmood|MBBS, FCPS|18|Maryam Memorial Hospital|Peshawar Road|Mon-Fri 3:30 PM - 6:30 PM|https://maryammemorialhospital.com/wp-content/uploads/2024/05/dr-asif-mehmood.jpg|false
